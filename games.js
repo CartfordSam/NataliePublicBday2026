@@ -38,7 +38,7 @@ L: Natalie has ingested Potassium Nitrate
 ## Q7
 T: Natalie is alergic to mosquito bites
 T: Natalie is alergic to kiwi skins
-L: Natalie is alergic to latex (condoms lol)
+L: Natalie is alergic to latex
 
 ## Q8
 T: Natalie did every NYT crossword in 2024
